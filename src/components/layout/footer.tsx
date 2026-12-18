@@ -48,7 +48,7 @@ export function Footer() {
               <GitHubIcon className="h-5 w-5" />
             </a>
             <a
-              href="mailto:contact@seanwalter.top"
+              href="mailto:contact@seanwalter.cn"
               className={clsx(
                 'transition-colors',
                 theme === 'dark'

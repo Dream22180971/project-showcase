@@ -84,7 +84,7 @@ export default function AboutPage() {
             </span>
             <span className="flex items-center gap-1.5">
               <Mail className="w-4 h-4" />
-              contact@seanwalter.top
+              contact@seanwalter.cn
             </span>
           </div>
         </motion.div>
