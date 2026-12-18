@@ -5,7 +5,7 @@ const description =
   'AI Developer and Indie Maker portfolio showcasing desktop apps, web projects, and AI tools.';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://projects.seanwalter.top'),
+  metadataBase: new URL('https://projects.seanwalter.cn'),
   title,
   description,
   keywords: [
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: 'website',
     locale: 'en_US',
-    url: 'https://projects.seanwalter.top',
+    url: 'https://projects.seanwalter.cn',
     siteName: 'Sean Walter Projects',
     title,
     description,
