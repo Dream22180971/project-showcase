@@ -40,7 +40,7 @@ export const projects: Project[] = [
     image: '/images/projects/yourentool-cover.png',
     links: {
       github: 'https://github.com/Dream22180971/YouRenTool',
-      deploy: 'https://youren.seanwalter.top',
+      deploy: 'https://youren.seanwalter.cn',
     },
     status: 'active',
     featured: true,
@@ -101,7 +101,7 @@ export const projects: Project[] = [
     image: '/images/projects/blog-cover.png',
     links: {
       github: 'https://github.com/Dream22180971/my-portfolio-blog',
-      deploy: 'https://seanwalter.top',
+      deploy: 'https://seanwalter.cn',
     },
     status: 'active',
     featured: false,
@@ -156,7 +156,7 @@ A personal tech blog focused on:
     image: '/images/projects/museum-cover.png',
     links: {
       github: 'https://github.com/Dream22180971/animation-memory-museum',
-      deploy: 'https://museum.seanwalter.top/',
+      deploy: 'https://museum.seanwalter.cn/',
     },
     status: 'active',
     featured: true,
@@ -196,7 +196,7 @@ A tribute to the childhood memories of the post-00s generation, featuring classi
     tags: ['HTML', 'CSS', 'JavaScript', 'Vercel'],
     image: '/images/projects/yourentool-web-cover.png',
     links: {
-      deploy: 'https://yourentool-website.seanwalter.top',
+      deploy: 'https://youren.seanwalter.cn',
       github: 'https://github.com/Dream22180971/YouRenTool-Website',
     },
     status: 'active',
@@ -243,7 +243,7 @@ A tribute to the childhood memories of the post-00s generation, featuring classi
     image: '/images/projects/voyage-cover.png',
     links: {
       github: 'https://github.com/Dream22180971/VoyageAI',
-      deploy: 'https://voyageai.seanwalter.top',
+      deploy: 'https://voyageai.seanwalter.cn',
     },
     status: 'active',
     featured: true,

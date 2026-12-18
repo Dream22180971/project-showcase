@@ -155,7 +155,7 @@ export default function AboutPage() {
           <NeonButton href="https://github.com/Dream22180971">
             <GitHubIcon className="w-4 h-4 mr-2" /> GitHub
           </NeonButton>
-          <NeonButton href="https://seanwalter.top" variant="pink">
+          <NeonButton href="https://seanwalter.cn" variant="pink">
             {isZh ? '访问博客' : 'Visit Blog'}
           </NeonButton>
         </motion.div>
