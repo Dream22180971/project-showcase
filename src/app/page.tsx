@@ -151,7 +151,7 @@ export default function Home() {
           </motion.p>
 
           {/* Title — 逐词揭示 */}
-          <motion.div variants={heroFadeUp} className="mb-6">
+          <motion.h1 variants={heroFadeUp} className="mb-6">
             <RevealText
               text={t('hero.title')}
               className={clsx(
@@ -160,7 +160,7 @@ export default function Home() {
               )}
               delay={0.4}
             />
-          </motion.div>
+          </motion.h1>
 
           {/* Description */}
           <motion.p

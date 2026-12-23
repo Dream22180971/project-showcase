@@ -38,7 +38,7 @@ export function Navbar() {
                 : 'text-teal-700 group-hover:text-rose-700'
             )} />
             <span className={clsx(
-              'font-mono text-xs transition-colors sm:text-sm',
+              'hidden font-mono text-xs transition-colors sm:inline sm:text-sm',
               theme === 'dark'
                 ? 'text-neon-cyan group-hover:text-neon-pink'
                 : 'text-teal-700 group-hover:text-rose-700'
@@ -48,7 +48,7 @@ export function Navbar() {
           </Link>
 
           {/* Nav Items */}
-          <div className="flex items-center gap-3 sm:gap-6">
+          <div className="flex items-center gap-2 sm:gap-6">
             {navItems.map((item) => (
               <Link
                 key={item.href}
@@ -67,7 +67,7 @@ export function Navbar() {
             ))}
 
             {/* Theme & Language Toggle */}
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-1 sm:gap-2">
               <LanguageToggle />
               <ThemeToggle />
             </div>

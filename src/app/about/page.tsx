@@ -71,7 +71,7 @@ export default function AboutPage() {
           </div>
 
           <div className={clsx(
-            'flex items-center gap-4 text-sm',
+            'flex flex-wrap items-center gap-x-4 gap-y-1.5 text-sm',
             theme === 'dark' ? 'text-gray-500' : 'text-gray-500'
           )}>
             <span className="flex items-center gap-1.5">
@@ -82,9 +82,9 @@ export default function AboutPage() {
               <GitHubIcon className="w-4 h-4" />
               Dream22180971
             </span>
-            <span className="flex items-center gap-1.5">
-              <Mail className="w-4 h-4" />
-              contact@seanwalter.cn
+            <span className="flex min-w-0 items-center gap-1.5">
+              <Mail className="w-4 h-4 shrink-0" />
+              <span className="break-all">contact@seanwalter.cn</span>
             </span>
           </div>
         </motion.div>
